@@ -1,0 +1,20 @@
+
+# Ignore raw and processed datasets
+data/raw/
+data/processed/*.csv
+data/processed/*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment files
+.env
+.venv/
+
+# System files
+.DS_Store
+Thumbs.db
